@@ -193,6 +193,9 @@ def creer_carte(
         couleur = get_couleur_categorie(row["categorie"])
         icone = "check" if row["accessible"] is True else "remove" if row["accessible"] is False else "question"
 
+        # Couleur du marqueur selon l'accessibilité
+        couleur_marqueur = "green" if row["accessible"] is True else "red" if row["accessible"] is False else "gray"
+
         popup_html = f"""
         <div style="font-family: sans-serif; min-width: 200px;">
             <h4>{row['nom_commune']} ({row['code_commune']})</h4>
@@ -209,7 +212,7 @@ def creer_carte(
 
         folium.Marker(
             location=coords,
-            icon=folium.Icon(color="white", icon=icone, prefix="fa"),
+            icon=folium.Icon(color=couleur_marqueur, icon=icone, prefix="fa"),
             popup=folium.Popup(popup_html, max_width=300),
             tooltip=row["nom_commune"],
         ).add_to(carte)
