@@ -137,7 +137,7 @@ def creer_carte(
     carte = folium.Map(
         location=[48.8566, 2.3522],
         zoom_start=9,
-        tiles="CartoDB positron",
+            tiles="OpenStreetMap",
         control_scale=True,
     )
 
