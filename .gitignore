@@ -1,4 +1,4 @@
-# =============================================================================
+﻿# =============================================================================
 # .gitignore - Projet EAR212
 # =============================================================================
 
@@ -25,13 +25,14 @@ build/
 # --- Jupyter ---
 .ipynb_checkpoints/
 
-# --- Données volumineuses ---
+# --- DonnÃ©es volumineuses ---
 data/raw/*
 data/processed/*
 data/external/*
 !data/raw/.gitkeep
 !data/processed/.gitkeep
 !data/external/.gitkeep
+!data/external/communes_idf.geojson
 
 # --- Outputs ---
 outputs/figures/*

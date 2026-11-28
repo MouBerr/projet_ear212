@@ -1,7 +1,11 @@
 ﻿# Projet EAR212 — Où acheter avec mon budget en Île-de-France ?
 
+[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://projet-ear212.streamlit.app)
+
 Analyse des prix immobiliers en Île-de-France à partir des données DVF (Demandes de Valeurs Foncières).  
 Application interactive Streamlit + modèles de régression pour prédire les prix au m².
+
+> **🔗 Lien direct :** [https://projet-ear212.streamlit.app](https://projet-ear212.streamlit.app)
 
 ## Table des matières
 
